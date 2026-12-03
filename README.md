@@ -295,6 +295,11 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [Awesome OpenCode Skills](https://github.com/TheArchitectit/awesome-opencode-skills) — Skills for the OpenCode AI coding agent
 - [Awesome Claude Code](https://github.com/anthropics/awesome-claude-code) — Resources for Claude Code
 
+### Tools & Utilities
+
+- [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) - Free, client-side converter between SKILL.md, Cursor .mdc, Windsurf rules, AGENTS.md, GitHub Copilot instructions, and Cline with automatic YAML frontmatter completion.
+- [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) - Browser-only static risk scanner for SKILL.md and agent rules (flags destructive shell commands, credential reads, outbound requests, and prompt injection).
+
 ## License
 
 This repository is licensed under the Apache License 2.0.
