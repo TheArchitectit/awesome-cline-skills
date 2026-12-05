@@ -292,8 +292,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 ### Related Projects
 
-- [Awesome OpenCode Skills](https://github.com/TheArchitectit/awesome-opencode-skills) — Skills for the OpenCode AI coding agent
 - [Awesome Claude Code](https://github.com/anthropics/awesome-claude-code) — Resources for Claude Code
+- [Awesome OpenCode Skills](https://github.com/TheArchitectit/awesome-opencode-skills) — Skills for the OpenCode AI coding agent
+- [kfuse](https://github.com/sambaram/kfuse) — Zero-dependency local Go proxy to enforce hard USD budgets, break failing tool retry loops, and redact .env secrets.
 
 ## License
 
