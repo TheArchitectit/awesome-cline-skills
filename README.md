@@ -10,11 +10,11 @@
   <a href="https://www.apache.org/licenses/LICENSE-2.0">
     <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="License: Apache-2.0" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-49-blueviolet.svg?style=flat-square" alt="49 Skills" />
+  <img src="https://img.shields.io/badge/Skills-50-blueviolet.svg?style=flat-square" alt="50 Skills" />
 <a href="https://github.com/sponsors/TheArchitectit"><img src="https://img.shields.io/badge/Sponsor-TheArchitectit-FF69B4?style=flat&logo=github-sponsors" alt="Sponsor" /></a>
 </p>
 
-A curated list of 49 practical Cline Skills for enhancing productivity across the [Cline](https://cline.bot) AI coding agent ecosystem.
+A curated list of 50 practical Cline Skills for enhancing productivity across the [Cline](https://cline.bot) AI coding agent ecosystem.
 
 ## Contents
 
@@ -129,6 +129,7 @@ Skills can be installed in two places:
 | [audio-gen](./skills/audio-gen/) | Audio generation and transcription: text-to-speech (edge-tts, Piper), speech-to-text (Whisper), format conversion, podcast production, and audio editing | 📖 Comprehensive |
 | [canvas-design](./skills/canvas-design/) | Create original visual art and designs as PNG or PDF using design philosophy principles, composition, and craftsmanship | 📄 Standard |
 | [image-enhancer](./skills/image-enhancer/) | Improve image and screenshot quality: resolution upscaling, sharpness correction, noise reduction, color optimization, and format conversion for docs, web, and print | 📖 Comprehensive |
+| [kling-ai-media](./skills/kling-ai-media/) | AI video, image, multi-shot storyboard, reusable Element, and motion-controlled clip generation via the official Kling AI OAuth 2.1 MCP server | 📄 Standard |
 | [video-frames](./skills/video-frames/) | Extract and analyze video frames, create thumbnails and sprite sheets, detect scene changes, and generate animated GIF previews | 📖 Comprehensive |
 | [youtube-transcript](./skills/youtube-transcript/) | Download YouTube video transcripts, captions, or subtitles directly | 📄 Standard |
 
