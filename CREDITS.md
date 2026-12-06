@@ -44,3 +44,9 @@ pre-commit hook verifies that each skill directory carries a LICENSE.
 2. Include the upstream `LICENSE` (or add Apache-2.0 `LICENSE.txt` for in-repo).
 3. Add a row to the relevant credits table above.
 4. Run `./scripts/check_skills.sh --strict` before committing.
+
+## First-party Contributed Skills
+
+| Skill dir | Source repo | License |
+| ----------- | ------------- | --------- |
+| `kling-ai-media` | klingai-tech/skills | MIT |
