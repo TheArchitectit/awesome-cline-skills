@@ -92,6 +92,7 @@ Skills can be installed in two places:
 | [test-fixing](./skills/test-fixing/) | Run tests and systematically fix all failing tests using smart error grouping | 📄 Standard |
 | [using-git-worktrees](./skills/using-git-worktrees/) | Create isolated git worktrees for feature work with smart directory selection and safety verification | 📄 Standard |
 | [webapp-testing](./skills/webapp-testing/) | Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots | 📄 Standard |
+| [imba-agent](./skills/imba-agent/) | Prepaid IMBA Agent API & MCP skill for virtual Visa/Mastercard cards (3-D Secure), 150+ country travel eSIMs, ~20k gift cards, and KYT screening with zero crypto-withdrawal endpoints | 📖 Comprehensive |
 
 ### Data & Analysis
 
