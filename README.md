@@ -10,11 +10,11 @@
   <a href="https://www.apache.org/licenses/LICENSE-2.0">
     <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="License: Apache-2.0" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-49-blueviolet.svg?style=flat-square" alt="49 Skills" />
+  <img src="https://img.shields.io/badge/Skills-50-blueviolet.svg?style=flat-square" alt="50 Skills" />
 <a href="https://github.com/sponsors/TheArchitectit"><img src="https://img.shields.io/badge/Sponsor-TheArchitectit-FF69B4?style=flat&logo=github-sponsors" alt="Sponsor" /></a>
 </p>
 
-A curated list of 49 practical Cline Skills for enhancing productivity across the [Cline](https://cline.bot) AI coding agent ecosystem.
+A curated list of 50 practical Cline Skills for enhancing productivity across the [Cline](https://cline.bot) AI coding agent ecosystem.
 
 ## Contents
 
@@ -98,6 +98,7 @@ Skills can be installed in two places:
 | Skill | Description | Depth |
 |-------|-------------|-------|
 | [meeting-insights-analyzer](./skills/meeting-insights-analyzer/) | Analyzes meeting transcripts to uncover behavioral patterns, conflict avoidance, filler words, speaking ratios, and actionable communication feedback | 📄 Standard |
+| [consensus-search](./skills/consensus-search/) | Teaches when cross-engine consensus verification matters (API signatures, version facts) vs when it's wrong (breaking news) — pairs with the free-search MCP's 25 keyless engines | 📄 Standard |
 
 ### Business & Marketing
 
