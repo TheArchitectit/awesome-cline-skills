@@ -1,4 +1,4 @@
-﻿<h1 align="center">Awesome Cline Skills</h1>
+<h1 align="center">Awesome Cline Skills</h1>
 
 <p align="center">
   <a href="https://awesome.re">
@@ -10,11 +10,11 @@
   <a href="https://www.apache.org/licenses/LICENSE-2.0">
     <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="License: Apache-2.0" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-50-blueviolet.svg?style=flat-square" alt="50 Skills" />
+  <img src="https://img.shields.io/badge/Skills-52-blueviolet.svg?style=flat-square" alt="52 Skills" />
 <a href="https://github.com/sponsors/TheArchitectit"><img src="https://img.shields.io/badge/Sponsor-TheArchitectit-FF69B4?style=flat&logo=github-sponsors" alt="Sponsor" /></a>
 </p>
 
-A curated list of 50 practical Cline Skills for enhancing productivity across the [Cline](https://cline.bot) AI coding agent ecosystem.
+A curated list of 52 practical Cline Skills for enhancing productivity across the [Cline](https://cline.bot) AI coding agent ecosystem.
 
 ## Contents
 
@@ -68,7 +68,7 @@ Skills can be installed in two places:
 
 | Skill | Description | Depth |
 | ------- | ------------- | ------- |
-| [agent-tap](./skills/agent-tap/) | Local-first SQLite observability for inspecting coding-agent sessions, parent/child subagent spans, tool failure rates, and scheduled crons | ðŸŸ¢ Standard |
+| [agent-tap](./skills/agent-tap/) | Local-first SQLite observability for inspecting coding-agent sessions, parent/child subagent spans, tool failure rates, and scheduled crons | 📄 Standard |
 | [api-dev](./skills/api-dev/) | REST and GraphQL API design with schema-first approach, versioning, authentication, rate limiting, error handling, and documentation | 📖 Comprehensive |
 | [brainstorming](./skills/brainstorming/) | Explores user intent, requirements, and design before implementing creative work (use before any feature or component work) | 📖 Comprehensive |
 | [code-refactorer](./skills/code-refactorer/) | Refactoring with design patterns, SOLID principles, dead code elimination, performance optimization, and safe incremental workflows | 📖 Comprehensive |
