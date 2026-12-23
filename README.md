@@ -10,7 +10,7 @@
   <a href="https://www.apache.org/licenses/LICENSE-2.0">
     <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="License: Apache-2.0" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-52-blueviolet.svg?style=flat-square" alt="52 Skills" />
+  <img src="https://img.shields.io/badge/Skills-53-blueviolet.svg?style=flat-square" alt="53 Skills" />
 <a href="https://github.com/sponsors/TheArchitectit"><img src="https://img.shields.io/badge/Sponsor-TheArchitectit-FF69B4?style=flat&logo=github-sponsors" alt="Sponsor" /></a>
 </p>
 
@@ -101,6 +101,7 @@ Skills can be installed in two places:
 |-------|-------------|-------|
 | [meeting-insights-analyzer](./skills/meeting-insights-analyzer/) | Analyzes meeting transcripts to uncover behavioral patterns, conflict avoidance, filler words, speaking ratios, and actionable communication feedback | 📄 Standard |
 | [consensus-search](./skills/consensus-search/) | Teaches when cross-engine consensus verification matters (API signatures, version facts) vs when it's wrong (breaking news) — pairs with the free-search MCP's 25 keyless engines | 📄 Standard |
+| [health-vietnam-clinical-tools](./skills/health-vietnam-clinical-tools/) | Query 60 validated clinical calculators, 52 health quiz methodologies, 134,700+ Vietnam BHYT facilities, and 8-language medical guides via zero-auth Remote MCP | 📄 Standard |
 
 ### Business & Marketing
 
