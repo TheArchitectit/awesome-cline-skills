@@ -102,6 +102,7 @@ Skills can be installed in two places:
 | [meeting-insights-analyzer](./skills/meeting-insights-analyzer/) | Analyzes meeting transcripts to uncover behavioral patterns, conflict avoidance, filler words, speaking ratios, and actionable communication feedback | 📄 Standard |
 | [consensus-search](./skills/consensus-search/) | Teaches when cross-engine consensus verification matters (API signatures, version facts) vs when it's wrong (breaking news) — pairs with the free-search MCP's 25 keyless engines | 📄 Standard |
 | [health-vietnam-clinical-tools](./skills/health-vietnam-clinical-tools/) | Query 60 validated clinical calculators, 52 health quiz methodologies, 134,700+ Vietnam BHYT facilities, and 8-language medical guides via zero-auth Remote MCP | 📄 Standard |
+| [tenderline-uk-procurement](./skills/tenderline-uk-procurement/) | Search live UK public procurement tenders (Find a Tender & Contracts Finder), profile buyers/winners, and check lot-level competition via hosted OAuth MCP ([guide](https://tenderline.uk/ai-assistant)) | ⭐⭐ |
 
 ### Business & Marketing
 
