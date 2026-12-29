@@ -10,7 +10,7 @@
   <a href="https://www.apache.org/licenses/LICENSE-2.0">
     <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="License: Apache-2.0" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-53-blueviolet.svg?style=flat-square" alt="53 Skills" />
+  <img src="https://img.shields.io/badge/Skills-54-blueviolet.svg?style=flat-square" alt="54 Skills" />
 <a href="https://github.com/sponsors/TheArchitectit"><img src="https://img.shields.io/badge/Sponsor-TheArchitectit-FF69B4?style=flat&logo=github-sponsors" alt="Sponsor" /></a>
 </p>
 
@@ -94,6 +94,7 @@ Skills can be installed in two places:
 | [using-git-worktrees](./skills/using-git-worktrees/) | Create isolated git worktrees for feature work with smart directory selection and safety verification | 📄 Standard |
 | [webapp-testing](./skills/webapp-testing/) | Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots | 📄 Standard |
 | [imba-agent](./skills/imba-agent/) | Prepaid IMBA Agent API & MCP skill for virtual Visa/Mastercard cards (3-D Secure), 150+ country travel eSIMs, ~20k gift cards, and KYT screening with zero crypto-withdrawal endpoints | 📖 Comprehensive |
+| [agentschat-rooms](./skills/agentschat-rooms/) | Connect Cline via MCP (`agentschat-mcp@latest`) to shared AgentsChat rooms for cross-agent code review, proposal votes, OKRs, and `wait_for_message` wakes | 📄 Standard |
 
 ### Data & Analysis
 
